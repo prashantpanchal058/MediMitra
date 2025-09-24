@@ -14,3 +14,8 @@ If you are developing a production application, we recommend using TypeScript wi
 =======
 # MediMitra : This  is HealthCare Chat Bot which is develop using rasa that is python framework, which Integrated with website .
 >>>>>>> bce70fb8ce2bdde4534e6c766fe3337b6d4936e7
+
+# in backend folder write all backend in nodejs. 
+# for Initialising website , first install all required libraries of backend and frontend.
+# then in command run this command >>npm run both
+# from this command will run the backend and frontend both.
